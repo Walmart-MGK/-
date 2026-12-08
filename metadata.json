@@ -1,0 +1,6 @@
+{
+  "name": "本科毕业论文开题报告工作台",
+  "description": "面向2027届计算机与软件学院本科毕业论文的开题报告撰写、规范核查、Word导出与多格式文档AI解析工作台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
